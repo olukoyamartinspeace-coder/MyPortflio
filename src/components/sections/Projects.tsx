@@ -41,6 +41,51 @@ export const Projects = () => {
             github: "https://github.com/olukoyamartinspeace-coder/HYBRID-TRADING-BOT",
             live: "#",
             color: "#7000ff"
+        },
+        {
+            title: "New Era Solar",
+            role: "Fullstack Developer",
+            description: "The new era of lighting your future with solar — a modern platform for solar energy solutions with a sleek, futuristic design.",
+            tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+            github: "https://github.com/olukoyamartinspeace-coder/new-era-solar",
+            live: "https://new-era-solar-gamma.vercel.app",
+            color: "#ffaa00"
+        },
+        {
+            title: "Buildgo",
+            role: "Frontend Developer",
+            description: "A cinematic, visually immersive website for a construction company featuring smooth transitions and dynamic page layouts.",
+            tech: ["HTML", "CSS", "JavaScript"],
+            github: "https://github.com/olukoyamartinspeace-coder/Buildgo",
+            live: "https://buildgo-nine.vercel.app",
+            color: "#ff4400"
+        },
+        {
+            title: "Equity Resort",
+            role: "Fullstack Developer",
+            description: "A premium resort booking and management platform with a refined user experience and modern interface design.",
+            tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+            github: "https://github.com/olukoyamartinspeace-coder/equity-resort",
+            live: "https://equity-resort-theta.vercel.app",
+            color: "#00cc88"
+        },
+        {
+            title: "CourseVerse",
+            role: "Lead Developer",
+            description: "A 3D course recommendation web app that uses personality assessments and AI to match students with the right courses and universities.",
+            tech: ["Next.js", "TypeScript", "Three.js", "AI"],
+            github: "https://github.com/olukoyamartinspeace-coder/sckool",
+            live: "#",
+            color: "#9900ff"
+        },
+        {
+            title: "Klulead Garden",
+            role: "Frontend Developer",
+            description: "A clean, modern website for a garden and landscaping business with responsive design and smooth user interactions.",
+            tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+            github: "https://github.com/olukoyamartinspeace-coder/klulead-garden-website",
+            live: "https://klulead-garden-website.vercel.app",
+            color: "#22cc44"
         }
     ];
 

@@ -2,29 +2,40 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Download, Briefcase, GraduationCap, Award } from "lucide-react";
+import { Download, Briefcase, GraduationCap, Wrench } from "lucide-react";
 
 export const Resume = () => {
     const experience = [
         {
-            company: "Quantum Systems",
-            role: "Internship Student In Frontend Architect",
-            period: "2024 - Present",
-            description: "Pioneering the next generation of cloud interfaces using distributed React components and WebGL visualizations."
+            company: "Shalom, Ogun State",
+            role: "Product & Data Operations Manager",
+            period: "2026",
+            description: "Managed product data and sales records for a custom e-commerce platform, ensuring 100% accuracy in inventory listings. Reviewed user-generated content, categorizing issues by type for the development team. Maintained strict quality control, correcting inconsistencies others missed."
         },
         {
-            company: "Cydertech Research",
-            role: "Senior Fullstack Engineer",
+            company: "Cydertech, Ibadan",
+            role: "AI Systems & Quality Assurance Trainee",
             period: "2025 - 2026",
-            description: "Developed decentralized data pipelines and collaborated on the core protocol for scientific data exchange."
+            description: "Evaluated AI-generated outputs, identifying inconsistencies against defined success criteria. Tested prompt variations and logged edge-case responses. Maintained a 95%+ accuracy rate in issue reporting while collaborating with senior engineers on failure mode documentation."
+        },
+        {
+            company: "Cybercafe, Ibadan",
+            role: "Junior Developer & Systems Tester",
+            period: "2024",
+            description: "Performed routine system checks and debugged software issues following standardized procedures. Documented technical faults and user complaints in structured reports for resolution."
         }
     ];
 
     const education = [
         {
-            school: "Cyder Tech Institute",
-            degree: "B.S. in Computational Design",
-            period: "2025 "
+            school: "CyderTech, Ibadan",
+            degree: "1st Degree in Fullstack Development & Machine Learning",
+            period: "2019 - 2025"
+        },
+        {
+            school: "Ijebu Anglican Diocean College, Ogun State",
+            degree: "SSCE",
+            period: "2019"
         }
     ];
 
@@ -106,11 +117,25 @@ export const Resume = () => {
 
                         <div className="space-y-8">
                             <div className="flex items-center gap-3 text-white/50 font-mono text-xs uppercase tracking-widest">
-                                <Award size={16} /> Recognition
+                                <Wrench size={16} /> Key Skills
                             </div>
-                            <div className="glass p-6 rounded-2xl border border-white/5">
-                                <h4 className="text-lg font-bold text-white mb-1">AOTD Finalist 2025</h4>
-                                <p className="text-sm text-muted-foreground font-medium text-justify">Awarded for visual excellence and interactive innovation in web design.</p>
+                            <div className="glass p-6 rounded-2xl border border-white/5 space-y-4">
+                                <div>
+                                    <h4 className="text-sm font-bold text-primary mb-2">QA & Testing</h4>
+                                    <p className="text-sm text-muted-foreground">Manual data validation, error classification, edge-case detection</p>
+                                </div>
+                                <div>
+                                    <h4 className="text-sm font-bold text-primary mb-2">AI Familiarity</h4>
+                                    <p className="text-sm text-muted-foreground">LLM behavior evaluation across text, image, and audio formats</p>
+                                </div>
+                                <div>
+                                    <h4 className="text-sm font-bold text-primary mb-2">Data Management</h4>
+                                    <p className="text-sm text-muted-foreground">High-volume data entry with zero-error tracking</p>
+                                </div>
+                                <div>
+                                    <h4 className="text-sm font-bold text-primary mb-2">Technical</h4>
+                                    <p className="text-sm text-muted-foreground">Python, SQL, AWS, Git, CI/CD</p>
+                                </div>
                             </div>
                         </div>
                     </div>
