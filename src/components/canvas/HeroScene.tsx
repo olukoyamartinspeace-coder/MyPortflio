@@ -2,6 +2,7 @@
 
 import React, { Suspense, useRef } from 'react';
 import { Canvas } from '@react-three/fiber';
+// @ts-ignore
 import { Environment, Stars } from '@react-three/drei';
 import { EffectComposer, Bloom } from '@react-three/postprocessing';
 import { WireframeGlobe } from './WireframeGlobe';

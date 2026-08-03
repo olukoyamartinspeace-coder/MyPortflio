@@ -2,6 +2,7 @@
 
 import React, { useRef, useLayoutEffect } from 'react';
 import { useFrame } from '@react-three/fiber';
+// @ts-ignore
 import { Icosahedron, Edges } from '@react-three/drei';
 import * as THREE from 'three';
 import gsap from 'gsap';

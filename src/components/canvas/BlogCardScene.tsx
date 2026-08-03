@@ -2,6 +2,7 @@
 
 import React, { useRef, Suspense } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
+// @ts-ignore
 import { MeshDistortMaterial } from "@react-three/drei";
 import * as THREE from "three";
 
