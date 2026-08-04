@@ -9,37 +9,41 @@ export const Projects = () => {
         {
             title: "omniFlows",
             role: "Lead Architect",
-            description: "*OmniFlow** is a next-generation, quantum-resistant decentralized identity and authentication platform built for the **BNB Chain** ecosystem",
+            description: "OmniFlow is a next-generation, quantum-resistant decentralized identity and authentication platform built for the BNB Chain ecosystem.",
             tech: ["node.js", "javascript", "html", "css"],
             github: "https://github.com/olukoyamartinspeace-coder/omni-flow",
             live: "#omniflows.sbs",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/omni-flow#readme",
             color: "#00f0ff"
         },
         {
             title: "Booking- Web",
             role: "Fullstack Engineer",
-            description: "A premium, modern booking management system for studios and radio stations",
-            tech: ["Html", "CSS", "JAVASCRIPT",],
+            description: "A premium, modern booking management system for studios and radio stations with a state-of-the-art admin dashboard.",
+            tech: ["Html", "CSS", "JAVASCRIPT"],
             github: "https://github.com/olukoyamartinspeace-coder/BOOKING-WEB",
             live: "#",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/BOOKING-WEB#readme",
             color: "#ff00ff"
         },
         {
             title: "Stride UI",
             role: "Frontend Specialist",
-            description: "Stride positions itself as Africa’s trusted online wholesale marketplace — combining product discovery, secure escrow payments, verified suppliers, and instant negotiation into a single platform that empowers retailers to source quality goods confidently and wholesalers to reach more buyers efficiently.",
+            description: "Stride positions itself as Africa's trusted online wholesale marketplace — combining product discovery, secure escrow payments, verified suppliers, and instant negotiation.",
             tech: ["HTML", "css", "javascript"],
             github: "https://github.com/olukoyamartinspeace-coder/STRIDE-uiux",
             live: "#",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/STRIDE-uiux",
             color: "#0044ff"
         },
         {
-            title: "Hybrid trader",
+            title: "Hybrid Trader",
             role: "Backend Architect",
-            description: "Real-time high-frequency trading dashboard.These is a bot that works with any broker and can be used for scalping and swing trading.",
+            description: "Real-time high-frequency trading dashboard. A bot that works with any broker for scalping and swing trading.",
             tech: ["Rust", "WASM", "D3.js", "WebSockets"],
             github: "https://github.com/olukoyamartinspeace-coder/HYBRID-TRADING-BOT",
             live: "#",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/HYBRID-TRADING-BOT",
             color: "#7000ff"
         },
         {
@@ -49,6 +53,7 @@ export const Projects = () => {
             tech: ["Next.js", "TypeScript", "Tailwind CSS"],
             github: "https://github.com/olukoyamartinspeace-coder/new-era-solar",
             live: "https://new-era-solar-gamma.vercel.app",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/new-era-solar",
             color: "#ffaa00"
         },
         {
@@ -58,6 +63,7 @@ export const Projects = () => {
             tech: ["HTML", "CSS", "JavaScript"],
             github: "https://github.com/olukoyamartinspeace-coder/Buildgo",
             live: "https://buildgo-nine.vercel.app",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/Buildgo",
             color: "#ff4400"
         },
         {
@@ -67,6 +73,7 @@ export const Projects = () => {
             tech: ["Next.js", "TypeScript", "Tailwind CSS"],
             github: "https://github.com/olukoyamartinspeace-coder/equity-resort",
             live: "https://equity-resort-theta.vercel.app",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/equity-resort",
             color: "#00cc88"
         },
         {
@@ -76,6 +83,7 @@ export const Projects = () => {
             tech: ["Next.js", "TypeScript", "Three.js", "AI"],
             github: "https://github.com/olukoyamartinspeace-coder/sckool",
             live: "#",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/sckool",
             color: "#9900ff"
         },
         {
@@ -85,6 +93,7 @@ export const Projects = () => {
             tech: ["Next.js", "TypeScript", "Tailwind CSS"],
             github: "https://github.com/olukoyamartinspeace-coder/klulead-garden-website",
             live: "https://klulead-garden-website.vercel.app",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/klulead-garden-website",
             color: "#22cc44"
         },
         {
@@ -94,6 +103,7 @@ export const Projects = () => {
             tech: ["Next.js", "TypeScript", "Tailwind CSS"],
             github: "https://github.com/olukoyamartinspeace-coder/fera-table",
             live: "https://fera-table.vercel.app",
+            caseStudy: "https://github.com/olukoyamartinspeace-coder/fera-table",
             color: "#ff2266"
         }
     ];
@@ -187,13 +197,16 @@ export const Projects = () => {
                                 </div>
 
                                 <div className="mt-12 flex items-center gap-4 relative z-10">
-                                    <motion.button
+                                    <motion.a
+                                        href={project.caseStudy}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
                                         whileHover={{ x: 5 }}
-                                        className="text-white font-bold flex items-center gap-2 group/btn"
+                                        className="text-white font-bold flex items-center gap-2 group/btn cursor-pointer"
                                     >
                                         Explore Case Study
                                         <span className="text-primary group-hover/btn:translate-x-1 transition-transform">→</span>
-                                    </motion.button>
+                                    </motion.a>
                                 </div>
                             </div>
                         </motion.div>
