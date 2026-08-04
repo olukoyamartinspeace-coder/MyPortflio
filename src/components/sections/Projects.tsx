@@ -86,6 +86,15 @@ export const Projects = () => {
             github: "https://github.com/olukoyamartinspeace-coder/klulead-garden-website",
             live: "https://klulead-garden-website.vercel.app",
             color: "#22cc44"
+        },
+        {
+            title: "Fera's Table",
+            role: "Fullstack Developer",
+            description: "A premium luxury restaurant website featuring online ordering, catering quotes, menu browsing, and a blog — all with a polished UI/UX.",
+            tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+            github: "https://github.com/olukoyamartinspeace-coder/fera-table",
+            live: "https://fera-table.vercel.app",
+            color: "#ff2266"
         }
     ];
 
